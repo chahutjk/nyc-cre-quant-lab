@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nyc-cre-quant-lab"
+version = "0.1.0"
+description = "Institutional NYC Commercial Real Estate Quant Underwriting Toolkit: SOFR DSCR Rate-Shock Simulator, NYC ACRIS/MapPLUTO Cap-Rate Spread Analyzer, and 5-Yr DCF + 2-Tier LP/GP IRR Waterfall Engine."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+  {name = "Eddie Chabla"}
+]
+dependencies = [
+  "numpy>=1.26.0",
+  "pandas>=2.1.0",
+  "requests>=2.31.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

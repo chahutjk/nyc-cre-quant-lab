@@ -1,0 +1,296 @@
+{
+  "benchmark_asset": {
+    "bbl": "2-02423-0016",
+    "address": "289 Bonner Place, Bronx, NY 10456",
+    "zipcode": "10456",
+    "bldg_class": "C1",
+    "units_res": 9,
+    "units_total": 9,
+    "gross_sqft": 6840,
+    "lot_sqft": 2494,
+    "zoning": "R7-1",
+    "built_far": 2.74,
+    "max_resid_far": 3.44,
+    "year_built": 1931,
+    "assessed_total": 439200.0,
+    "deed_crfn": "2018000126301",
+    "deed_date": "2018-04-16",
+    "deed_price": 1825000.0,
+    "mortgage_crfn": "2018000126304",
+    "mortgage_amount": 529727.03,
+    "price_per_unit": 202777.78,
+    "price_per_gsf": 266.81,
+    "unused_resid_far": 0.7,
+    "buildable_air_rights_sqft": 1745.8
+  },
+  "year1_noi": 127750.0,
+  "cap_rate_spread": {
+    "cap_rate": 0.07,
+    "treasury_10y": 0.0435,
+    "spread_decimal": 0.0265,
+    "spread_bps": 265.0
+  },
+  "loan_sizing": {
+    "ltv_capped_loan": 1186250.0,
+    "dscr_capped_loan": 1347428.81,
+    "debt_yield_capped_loan": 1419444.44,
+    "max_proceeds": 1186250.0,
+    "binding_constraint": "LTV",
+    "implied_ltv": 0.65,
+    "implied_dscr_amort": 1.4198,
+    "implied_debt_yield": 0.1077,
+    "annual_loan_constant": 0.075848
+  },
+  "sofr_shock_capped_550bps": [
+    {
+      "shock_bps": -100,
+      "unhedged_sofr": 0.033,
+      "effective_sofr": 0.033,
+      "all_in_rate": 0.055,
+      "io_annual_debt_service": 65243.75,
+      "amort_annual_debt_service": 80824.76,
+      "io_dscr": 1.958,
+      "amort_dscr": 1.581,
+      "balloon_balance_at_maturity": 1135555.44,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": -50,
+      "unhedged_sofr": 0.038,
+      "effective_sofr": 0.038,
+      "all_in_rate": 0.06,
+      "io_annual_debt_service": 71175.0,
+      "amort_annual_debt_service": 85346.02,
+      "io_dscr": 1.795,
+      "amort_dscr": 1.497,
+      "balloon_balance_at_maturity": 1139797.28,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 0,
+      "unhedged_sofr": 0.043,
+      "effective_sofr": 0.043,
+      "all_in_rate": 0.065,
+      "io_annual_debt_service": 77106.25,
+      "amort_annual_debt_service": 89974.88,
+      "io_dscr": 1.657,
+      "amort_dscr": 1.42,
+      "balloon_balance_at_maturity": 1143749.53,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 50,
+      "unhedged_sofr": 0.048,
+      "effective_sofr": 0.048,
+      "all_in_rate": 0.07,
+      "io_annual_debt_service": 83037.5,
+      "amort_annual_debt_service": 94705.81,
+      "io_dscr": 1.538,
+      "amort_dscr": 1.349,
+      "balloon_balance_at_maturity": 1147423.6,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 100,
+      "unhedged_sofr": 0.053,
+      "effective_sofr": 0.053,
+      "all_in_rate": 0.075,
+      "io_annual_debt_service": 88968.75,
+      "amort_annual_debt_service": 99533.19,
+      "io_dscr": 1.436,
+      "amort_dscr": 1.283,
+      "balloon_balance_at_maturity": 1150831.51,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 150,
+      "unhedged_sofr": 0.058,
+      "effective_sofr": 0.055,
+      "all_in_rate": 0.077,
+      "io_annual_debt_service": 91341.25,
+      "amort_annual_debt_service": 101489.88,
+      "io_dscr": 1.399,
+      "amort_dscr": 1.259,
+      "balloon_balance_at_maturity": 1152122.94,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 200,
+      "unhedged_sofr": 0.063,
+      "effective_sofr": 0.055,
+      "all_in_rate": 0.077,
+      "io_annual_debt_service": 91341.25,
+      "amort_annual_debt_service": 101489.88,
+      "io_dscr": 1.399,
+      "amort_dscr": 1.259,
+      "balloon_balance_at_maturity": 1152122.94,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 300,
+      "unhedged_sofr": 0.073,
+      "effective_sofr": 0.055,
+      "all_in_rate": 0.077,
+      "io_annual_debt_service": 91341.25,
+      "amort_annual_debt_service": 101489.88,
+      "io_dscr": 1.399,
+      "amort_dscr": 1.259,
+      "balloon_balance_at_maturity": 1152122.94,
+      "breaches_covenant": false
+    }
+  ],
+  "sofr_shock_unhedged": [
+    {
+      "shock_bps": -100,
+      "unhedged_sofr": 0.033,
+      "effective_sofr": 0.033,
+      "all_in_rate": 0.055,
+      "io_annual_debt_service": 65243.75,
+      "amort_annual_debt_service": 80824.76,
+      "io_dscr": 1.958,
+      "amort_dscr": 1.581,
+      "balloon_balance_at_maturity": 1135555.44,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": -50,
+      "unhedged_sofr": 0.038,
+      "effective_sofr": 0.038,
+      "all_in_rate": 0.06,
+      "io_annual_debt_service": 71175.0,
+      "amort_annual_debt_service": 85346.02,
+      "io_dscr": 1.795,
+      "amort_dscr": 1.497,
+      "balloon_balance_at_maturity": 1139797.28,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 0,
+      "unhedged_sofr": 0.043,
+      "effective_sofr": 0.043,
+      "all_in_rate": 0.065,
+      "io_annual_debt_service": 77106.25,
+      "amort_annual_debt_service": 89974.88,
+      "io_dscr": 1.657,
+      "amort_dscr": 1.42,
+      "balloon_balance_at_maturity": 1143749.53,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 50,
+      "unhedged_sofr": 0.048,
+      "effective_sofr": 0.048,
+      "all_in_rate": 0.07,
+      "io_annual_debt_service": 83037.5,
+      "amort_annual_debt_service": 94705.81,
+      "io_dscr": 1.538,
+      "amort_dscr": 1.349,
+      "balloon_balance_at_maturity": 1147423.6,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 100,
+      "unhedged_sofr": 0.053,
+      "effective_sofr": 0.053,
+      "all_in_rate": 0.075,
+      "io_annual_debt_service": 88968.75,
+      "amort_annual_debt_service": 99533.19,
+      "io_dscr": 1.436,
+      "amort_dscr": 1.283,
+      "balloon_balance_at_maturity": 1150831.51,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 150,
+      "unhedged_sofr": 0.058,
+      "effective_sofr": 0.058,
+      "all_in_rate": 0.08,
+      "io_annual_debt_service": 94900.0,
+      "amort_annual_debt_service": 104451.39,
+      "io_dscr": 1.346,
+      "amort_dscr": 1.223,
+      "balloon_balance_at_maturity": 1153985.77,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 200,
+      "unhedged_sofr": 0.063,
+      "effective_sofr": 0.063,
+      "all_in_rate": 0.085,
+      "io_annual_debt_service": 100831.25,
+      "amort_annual_debt_service": 109454.83,
+      "io_dscr": 1.267,
+      "amort_dscr": 1.167,
+      "balloon_balance_at_maturity": 1156899.16,
+      "breaches_covenant": false
+    },
+    {
+      "shock_bps": 300,
+      "unhedged_sofr": 0.073,
+      "effective_sofr": 0.073,
+      "all_in_rate": 0.095,
+      "io_annual_debt_service": 112693.75,
+      "amort_annual_debt_service": 119695.6,
+      "io_dscr": 1.134,
+      "amort_dscr": 1.067,
+      "balloon_balance_at_maturity": 1162055.26,
+      "breaches_covenant": true
+    }
+  ],
+  "dcf_and_waterfall": {
+    "total_acquisition_cost": 1879750.0,
+    "total_equity": 693500.0,
+    "going_in_cap_rate": 0.07,
+    "gross_exit_price": 2272176.72,
+    "exit_loan_payoff": 1143749.53,
+    "unlevered_irr": 0.0987,
+    "levered_irr": 0.148,
+    "levered_equity_multiple": 1.877,
+    "lp_irr": 0.1343,
+    "lp_equity_multiple": 1.773,
+    "gp_irr": 0.2479,
+    "gp_equity_multiple": 2.811,
+    "annual_schedule": [
+      {
+        "year": 1,
+        "noi": 127750.0,
+        "capex": 4500.0,
+        "debt_service": 77106.25,
+        "unlevered_cf": 123250.0,
+        "levered_cf": 46143.75
+      },
+      {
+        "year": 2,
+        "noi": 132521.22,
+        "capex": 4500.0,
+        "debt_service": 77106.25,
+        "unlevered_cf": 128021.22,
+        "levered_cf": 50914.97
+      },
+      {
+        "year": 3,
+        "noi": 137463.0,
+        "capex": 4500.0,
+        "debt_service": 89974.88,
+        "unlevered_cf": 132963.0,
+        "levered_cf": 42988.12
+      },
+      {
+        "year": 4,
+        "noi": 142581.25,
+        "capex": 4500.0,
+        "debt_service": 89974.88,
+        "unlevered_cf": 138081.25,
+        "levered_cf": 48106.37
+      },
+      {
+        "year": 5,
+        "noi": 147882.11,
+        "capex": 4500.0,
+        "debt_service": 89974.88,
+        "unlevered_cf": 2347393.53,
+        "levered_cf": 1113669.12
+      }
+    ]
+  }
+}
